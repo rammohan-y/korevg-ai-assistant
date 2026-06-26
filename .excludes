@@ -1,0 +1,11 @@
+# Projects to exclude from indexing (one per line)
+# Lines starting with # are comments
+#
+# Uncomment or add projects you want to skip:
+koreserver
+freeswitch
+korevg-llm-model
+rnnoise
+recordings
+recording-sources
+gemini-s2s-example

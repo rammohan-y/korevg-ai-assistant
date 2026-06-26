@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+chroma_store/
+*.egg-info/
+.env
